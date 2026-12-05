@@ -93,6 +93,13 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
 
 > 详细说明见 [docs/README.full.md](docs/README.full.md)。
 
+## 工作原理与前提
+
+- 程序本身不改动手机：不 root、不装 Xposed、不 hook 任何 App，只在电脑端通过 ADB 与 scrcpy 操作。
+- 手机端只需开启「USB 调试」，用完可以关。
+- 关于能否被手机端感知：取决于系统版本、厂商 ROM 与目标 App 的实现，**本项目不做保证**。
+- 华为设备的 ADB 协议与标准实现不同，可能无法连接（未做真机验证）。
+
 ## 项目结构
 
 ```text
