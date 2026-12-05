@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Build / release
+build/
+dist/
+*.spec.bak
+
+# Local tools and models
+tools/*
+!tools/README.md
+models/
+*.gguf
+
+# Local data / logs / screenshots
+*.log
+*.jsonl
+quiz_watch/
+ai_shots/
+*.png
+!assets/*.png
+!docs/*.png
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
